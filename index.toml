@@ -61,10 +61,6 @@ file = "config/fancymenu/customization/options_screen_layout.txt"
 hash = "9de52afea360293053abc076efed945cdf3f634d91a0e4c2cba6cb2a4313769c"
 
 [[files]]
-file = "config/fancymenu/customization/pause_screen_layout.txt"
-hash = "5927b63a7260fdd16de81c35f5ef1e94621c8880003658391c59d700519274e0"
-
-[[files]]
 file = "config/fancymenu/customization/title_screen_layout.txt"
 hash = "d8a07f34ad775d53b256ac83260e8098aa808899674203d684e48f21679dbf61"
 
