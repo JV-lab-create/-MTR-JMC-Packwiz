@@ -101,11 +101,6 @@ file = "config/rphelper/config.json"
 hash = "df21dab97e088b3d1a4159da8a81a80e8284c66e9a3b3f023dca37363be5b6cf"
 
 [[files]]
-file = "mineturismo.pw.toml"
-hash = "ce31ad61fed861bdbfbe2a627c5c8913ca047938795421e27f6383301f6265f9"
-metafile = true
-
-[[files]]
 file = "mods/asahi.pw.toml"
 hash = "830f9c2e949dec3a15b3d2b3e44dbdea5dc29260f385996a23968cc25daf2e88"
 metafile = true
@@ -129,6 +124,10 @@ metafile = true
 file = "mods/cc-furniture.pw.toml"
 hash = "fe3a5c9b49818df2ae3a1860410e975d87db8cd8e7f10a6ceb2d76d1588d50f9"
 metafile = true
+
+[[files]]
+file = "mods/cc-parking.toml"
+hash = "1ec05c99f96b7f5bbd563cba345a4f089a25cafe5d01a52ccd16404cd5280b88"
 
 [[files]]
 file = "mods/cc-peripherals.pw.toml"
@@ -368,6 +367,11 @@ metafile = true
 [[files]]
 file = "mods/minecraft-transit-railway.pw.toml"
 hash = "50fb2d4e1fa252cbe7cee4983047c4b657fef71d0e8c9c0df91b3b46048f571f"
+metafile = true
+
+[[files]]
+file = "mods/mineturismo.pw.toml"
+hash = "ce31ad61fed861bdbfbe2a627c5c8913ca047938795421e27f6383301f6265f9"
 metafile = true
 
 [[files]]

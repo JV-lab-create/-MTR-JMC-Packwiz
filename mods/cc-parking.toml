@@ -1,0 +1,11 @@
+name = "CC-Parking"
+filename = "cc-parking.jar"
+side = "both"
+
+[download]
+url = "https://github.com/Browndog7912/CC-Parking/releases/download/v1.0.0/ccparking-1.2.0.jar"
+
+# A number of tools can generate the hash for you, including 7-zip and sha256sum
+# packwiz supports a number of hashes, including sha256, sha512, sha1 and md5
+hash-format = "sha256"
+hash = "d1958e652ff47ac35acf5623be721310ec1957eeb1f6fa0caee707ef6f910934"
