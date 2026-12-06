@@ -126,8 +126,9 @@ hash = "fe3a5c9b49818df2ae3a1860410e975d87db8cd8e7f10a6ceb2d76d1588d50f9"
 metafile = true
 
 [[files]]
-file = "mods/cc-parking.toml"
+file = "mods/cc-parking.pw.toml"
 hash = "1ec05c99f96b7f5bbd563cba345a4f089a25cafe5d01a52ccd16404cd5280b88"
+metafile = true
 
 [[files]]
 file = "mods/cc-peripherals.pw.toml"
