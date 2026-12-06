@@ -437,7 +437,7 @@ metafile = true
 
 [[files]]
 file = "mods/phonebook.pw.toml"
-hash = "8d036b20e7b96a1a91c992a77f406a2f63a1040c299873350e548db62ea1b929"
+hash = "37446caeacec5d27caf1a4c8da8f144cd523b724055efa08218eeb27049cac79"
 metafile = true
 
 [[files]]
