@@ -1,0 +1,13 @@
+name = "GlitchCore"
+filename = "GlitchCore-fabric-1.20.4-1.0.0.59.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/s3dmwKy5/versions/OdIJPwzd/GlitchCore-fabric-1.20.4-1.0.0.59.jar"
+hash-format = "sha512"
+hash = "3efd7f1bed7cfed16ac2bfebb1a8b2e8532866e569709e569597249cb0d3340496a31b92296eade6e85474001b4ff953e8477dc80f1cf1da43feb0ded6309480"
+
+[update]
+[update.modrinth]
+mod-id = "s3dmwKy5"
+version = "OdIJPwzd"

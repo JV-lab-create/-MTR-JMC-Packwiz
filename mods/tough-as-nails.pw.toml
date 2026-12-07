@@ -1,0 +1,13 @@
+name = "Tough As Nails"
+filename = "ToughAsNails-fabric-1.20.4-9.2.0.170.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ge1sOdFH/versions/jEQh6AFV/ToughAsNails-fabric-1.20.4-9.2.0.170.jar"
+hash-format = "sha512"
+hash = "ee577779cfa74d25d79da981964ede226d6cdaa365df79d33934ddb86b7ee28eb2510f96704cfd7e6f65711d6a570ab5c3e9f07dcb92d9a0efc1919cebcd340e"
+
+[update]
+[update.modrinth]
+mod-id = "ge1sOdFH"
+version = "jEQh6AFV"
