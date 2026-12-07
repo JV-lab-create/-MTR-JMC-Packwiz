@@ -122,7 +122,7 @@ metafile = true
 
 [[files]]
 file = "mods/cc-furniture.pw.toml"
-hash = "fe3a5c9b49818df2ae3a1860410e975d87db8cd8e7f10a6ceb2d76d1588d50f9"
+hash = "aa939da7e756f5e9333b5931fe29f47d1a2ce60622f29e3cc7bd9315b70040f4"
 metafile = true
 
 [[files]]
