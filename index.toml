@@ -132,7 +132,7 @@ metafile = true
 
 [[files]]
 file = "mods/cc-peripherals.pw.toml"
-hash = "16143b94eeb0a6537f2d8a8f3e63e9e34bbaf0c5952f2308f5523489f6070cc2"
+hash = "2046de773133e7efb467fb77f78287af4886eadcb2d80741575d58e2bead6fc5"
 metafile = true
 
 [[files]]
