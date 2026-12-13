@@ -3,9 +3,9 @@ filename = "cc-perfi.jar"
 side = "both"
 
 [download]
-url = "https://github.com/Browndog7912/CC-Peripherals/releases/download/v1.0.0/cc-peripherals-1.0.0.jar"
+url = "https://github.com/Browndog7912/CC-Peripherals/releases/download/v1.0.1-alpha/cc-peripherals-1.0.0.jar"
 
 # A number of tools can generate the hash for you, including 7-zip and sha256sum
 # packwiz supports a number of hashes, including sha256, sha512, sha1 and md5
 hash-format = "sha256"
-hash = "9ea2bdf4e86d6f601c7d0c0a70bc4727e8b2fc796128a242ae26b7b6171dc6e6"
+hash = "be81dc9ef519c1676abf12ac9c5e58b23a4da73f754ea6520508733756be3bd7"
