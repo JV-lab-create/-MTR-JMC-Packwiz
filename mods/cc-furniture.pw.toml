@@ -8,4 +8,4 @@ url = "https://github.com/Browndog7912/CC-Furniture/releases/download/v1.0.13-al
 # A number of tools can generate the hash for you, including 7-zip and sha256sum
 # packwiz supports a number of hashes, including sha256, sha512, sha1 and md5
 hash-format = "sha256"
-hash = "f4ad633dd2423356b9a833ebe9cf3a146a66040a8f368530a315e1e4691efb3e"
+hash = "fe2aad2c010e010dfad980108bf954241caa25e18507bfa75cedfdea6dd2979e"
