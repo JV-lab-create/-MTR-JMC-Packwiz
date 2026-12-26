@@ -1,13 +1,13 @@
 name = "Joban Client Mod"
-filename = "JCM-fabric-2.3.0+1.20.4.jar"
+filename = "JCM-fabric-2.3.1+1.20.4.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/lQqKCDhg/versions/mTzklb4z/JCM-fabric-2.3.0%2B1.20.4.jar"
+url = "https://cdn.modrinth.com/data/lQqKCDhg/versions/JE9DyDAf/JCM-fabric-2.3.1%2B1.20.4.jar"
 hash-format = "sha512"
-hash = "0a1a0a4670215e8395adcf3c9120e8610206901d238ea4d134a53634fb477c858210ae89217254d1b608eed56b540752979de3eb60d4aed8df45f16a1d49a244"
+hash = "91af639fd01e031e29c6e5636be84378d5445e8abadeec407167322ec484802febf9b1a11ae93d595a30bfcc919a14e17dd878d185931a56147a05caf8f92bda"
 
 [update]
 [update.modrinth]
 mod-id = "lQqKCDhg"
-version = "mTzklb4z"
+version = "JE9DyDAf"
