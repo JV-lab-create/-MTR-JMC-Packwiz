@@ -1,10 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = "New folder/index.toml"
-hash = "76d5b4eb6d46470b25c71603b211bc1fbaa8e633e8626fbcbed7f5070ba95aa6"
-
-[[files]]
 file = "config/custom-hud/config.json"
 hash = "defb6aff3dcce965c8ddfee9047fc70ce396421d9a15228f35bb93edc6ba9c67"
 
@@ -122,7 +118,7 @@ metafile = true
 
 [[files]]
 file = "mods/cc-furniture.pw.toml"
-hash = "3892cc653faf6893247f7bfc6c1dff17c57f00fd7d13c69adb4a5556742c3130"
+hash = "998e0e1947125c5345b670da1f628796285dc5957fc657d8d5fc632e8e4cfa39"
 metafile = true
 
 [[files]]
